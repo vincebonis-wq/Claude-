@@ -1,0 +1,7 @@
+{
+  "_aide": "page_id = identifiant de la page Facebook (visible dans l'URL de la Bibliothèque publicitaire : ...&view_all_page_id=123456). À défaut, 'recherche' = mots-clés.",
+  "concurrents": [
+    { "nom": "Exemple concurrent 1", "page_id": "REMPLACER" },
+    { "nom": "Exemple par mots-clés", "recherche": "formation ésotérisme" }
+  ]
+}
