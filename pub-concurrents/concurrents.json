@@ -1,7 +1,17 @@
 {
-  "_aide": "page_id = identifiant de la page Facebook (visible dans l'URL de la Bibliothèque publicitaire : ...&view_all_page_id=123456). À défaut, 'recherche' = mots-clés.",
+  "_aide": "Source : Notion « Analyse Concurrentielle (Mai 2026) » + « Veille Concurrentielle ». 'recherche' = mots-clés cherchés dans le texte des pubs. Remplacer par 'page_id' (identifiant de la page Facebook) dès qu'il est connu : plus précis.",
   "concurrents": [
-    { "nom": "Exemple concurrent 1", "page_id": "REMPLACER" },
-    { "nom": "Exemple par mots-clés", "recherche": "formation ésotérisme" }
+    { "nom": "Typhanie Courtois — École d'Énergétique Avancée", "recherche": "Typhanie Courtois" },
+    { "nom": "Luc Bodin", "recherche": "Luc Bodin" },
+    { "nom": "Académie Madelrieux", "recherche": "Madelrieux" },
+    { "nom": "SpiriVie Formations", "recherche": "SpiriVie" },
+    { "nom": "IFPIA", "recherche": "IFPIA" },
+    { "nom": "Pierre Beyer", "recherche": "Pierre Beyer" },
+    { "nom": "Centre Ésotérique Horakty", "recherche": "Horakty" },
+    { "nom": "Christina Sergi", "recherche": "Christina Sergi" },
+    { "nom": "Academy of Energy Healing", "recherche": "Academy of Energy Healing" },
+    { "nom": "Siddhi Yoga", "recherche": "Siddhi Yoga" },
+    { "nom": "Transformation Academy", "recherche": "Transformation Academy" },
+    { "nom": "Mindvalley", "recherche": "Mindvalley" }
   ]
 }

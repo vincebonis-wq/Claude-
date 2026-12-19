@@ -14,4 +14,6 @@
    - Tendances (angles et formats qui reviennent)
    - Nouveautés depuis le rapport précédent
    - 5 idées de pubs adaptées à OCCULT (appliquer la skill occult-copywriter)
-5. Écrire le rapport dans `pub-concurrents/rapports/rapport-<date>.md`.
+5. Publier le rapport sur la page web « Veille pubs concurrents » (artifact Claude,
+   republier la même page à chaque fois) et garder une copie dans
+   `pub-concurrents/rapports/rapport-<date>.md`.

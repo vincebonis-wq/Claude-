@@ -4,7 +4,7 @@ et les classe selon des indices de performance.
 
 Usage :
     python3 collecte.py                    # utilise concurrents.json
-    python3 collecte.py --pays FR,BE,CH    # pays de diffusion
+    python3 collecte.py --pays FR,BE       # pays de diffusion (UE)
 
 Jeton : variable META_ACCESS_TOKEN, ou injecté par le proxy de la session
 (en-tête Authorization: Bearer).
@@ -120,7 +120,7 @@ def classer(pubs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=ICI / "concurrents.json")
-    ap.add_argument("--pays", default="FR,BE,CH,LU")
+    ap.add_argument("--pays", default="FR,BE,LU", help="pays UE uniquement (l'API ne couvre que l'UE)")
     ap.add_argument("--max", type=int, default=300, help="pubs max par concurrent")
     ap.add_argument("--top", type=int, default=10, help="pubs gardées par concurrent")
     args = ap.parse_args()
