@@ -14,6 +14,7 @@
    - Tendances (angles et formats qui reviennent)
    - Nouveautés depuis le rapport précédent
    - 5 idées de pubs adaptées à OCCULT (appliquer la skill occult-copywriter)
-5. Publier le rapport sur la page web « Veille pubs concurrents » (artifact Claude,
-   republier la même page à chaque fois) et garder une copie dans
-   `pub-concurrents/rapports/rapport-<date>.md`.
+5. Mettre à jour `pub-concurrents/rapports/index.html` (même structure que le rapport
+   précédent) puis republier la page « Veille pubs concurrents » :
+   artifact slug `85048879-704a-4eb5-8327-d81d258f7337` (publish_files avec base_version
+   lue via get_artifact). Commit + push sur la branche de travail.

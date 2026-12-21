@@ -1,18 +1,90 @@
 {
-  "_aide": "Source : Notion « Analyse Concurrentielle (Mai 2026) » + « Veille Concurrentielle ». 'recherche' = mots-clés cherchés dans le texte des pubs. Remplacer par 'page_id' (identifiant de la page Facebook) dès qu'il est connu : plus précis.",
+  "_aide": "Source : Notion « Analyse Concurrentielle (Mai 2026) » + « Veille Concurrentielle ». 'recherche' = mots-clés cherchés dans le texte des pubs. Remplacer par 'page_id' (identifiant de la page Facebook) dès qu'il est connu : plus précis. 'filtre_pages' = ne garder que les pubs dont le nom de page contient un de ces mots (évite le bruit de la recherche par mots-clés).",
   "concurrents": [
-    { "nom": "Typhanie Courtois — École d'Énergétique Avancée", "recherche": "Typhanie Courtois" },
-    { "nom": "Luc Bodin", "recherche": "Luc Bodin" },
-    { "nom": "Académie Madelrieux", "recherche": "Madelrieux" },
-    { "nom": "SpiriVie Formations", "recherche": "SpiriVie" },
-    { "nom": "IFPIA", "recherche": "IFPIA" },
-    { "nom": "Pierre Beyer", "recherche": "Pierre Beyer" },
-    { "nom": "Centre Ésotérique Horakty", "recherche": "Horakty" },
-    { "nom": "Christina Sergi", "recherche": "Christina Sergi" },
-    { "nom": "Academy of Energy Healing", "recherche": "Academy of Energy Healing" },
-    { "nom": "Siddhi Yoga", "recherche": "Siddhi Yoga" },
-    { "nom": "Transformation Academy", "recherche": "Transformation Academy" },
-    { "nom": "Mindvalley", "recherche": "Mindvalley" },
-    { "nom": "Alma Oasis", "recherche": "Alma Oasis" }
+    {
+      "nom": "Typhanie Courtois — École d'Énergétique Avancée",
+      "recherche": "Typhanie Courtois",
+      "filtre_pages": [
+        "Typhanie"
+      ]
+    },
+    {
+      "nom": "Luc Bodin",
+      "recherche": "Luc Bodin"
+    },
+    {
+      "nom": "Académie Madelrieux",
+      "recherche": "Madelrieux"
+    },
+    {
+      "nom": "SpiriVie Formations",
+      "recherche": "SpiriVie",
+      "filtre_pages": [
+        "SpiriVie"
+      ]
+    },
+    {
+      "nom": "IFPIA",
+      "recherche": "IFPIA",
+      "filtre_pages": [
+        "IFPIA"
+      ]
+    },
+    {
+      "nom": "Pierre Beyer",
+      "recherche": "Pierre Beyer",
+      "filtre_pages": [
+        "Beyer"
+      ]
+    },
+    {
+      "nom": "Centre Ésotérique Horakty",
+      "recherche": "Horakty",
+      "filtre_pages": [
+        "Horakty"
+      ]
+    },
+    {
+      "nom": "Christina Sergi",
+      "recherche": "Christina Sergi",
+      "filtre_pages": [
+        "Sergi"
+      ]
+    },
+    {
+      "nom": "Academy of Energy Healing",
+      "recherche": "Academy of Energy Healing",
+      "filtre_pages": [
+        "Energy Healing"
+      ]
+    },
+    {
+      "nom": "Siddhi Yoga",
+      "recherche": "Siddhi Yoga",
+      "filtre_pages": [
+        "Siddhi"
+      ]
+    },
+    {
+      "nom": "Transformation Academy",
+      "recherche": "Transformation Academy",
+      "filtre_pages": [
+        "Transformation Academy"
+      ]
+    },
+    {
+      "nom": "Mindvalley",
+      "recherche": "Mindvalley",
+      "filtre_pages": [
+        "Mindvalley"
+      ]
+    },
+    {
+      "nom": "Alma Oasis",
+      "recherche": "Alma Oasis",
+      "filtre_pages": [
+        "Alma Oasis"
+      ]
+    }
   ]
 }

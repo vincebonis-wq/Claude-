@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille pubs concurrents</title>
+<meta name="claude:search" content="Rapport hebdomadaire de veille des publicités Meta (Facebook, Instagram) de concurrents dans la formation en énergétique et spiritualité. Classe les pubs qui tournent le plus longtemps, décrypte accroches, angles et offres, et propose des idées de pubs à tester. Mise en page sobre façon planche scientifique, avec un graphique en barres de durée de diffusion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mut:light-dark(#5a6070,#9aa1b2);--line:light-dark(#e3e5ea,#262b36);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb0ee);--soft:light-dark(#f5f6f8,#161a22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1180px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;font-weight:600;margin:6px 0 16px;max-width:22ch}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:600;margin:64px 0 18px;padding-top:22px;border-top:1px solid var(--line)}
+h3{font-size:19px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+.meta{color:var(--mut);font-size:15px}
+a{color:var(--blue)}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:22px}
+@media(max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}}
+.todo{list-style:none;padding:0;margin:0;counter-reset:n}
+.todo li{padding:12px 0 12px 44px;border-top:1px solid var(--line);position:relative;counter-increment:n}
+.todo li::before{content:counter(n);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:600}
+.fig{background:var(--soft);padding:22px;border-radius:4px}
+.fig h3{font-size:16px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;margin:12px 0;font-size:14px}
+.bar b{display:block;font-weight:600}
+.bar small{color:var(--mut)}
+.track{position:relative;height:26px}
+.fill{height:100%;background:var(--blue);border-radius:2px}
+.fill.hot{background:var(--red)}
+.track span{position:absolute;top:3px;left:calc(var(--w) + 8px);font-size:13px;white-space:nowrap;color:var(--ink)}
+.track span.in{left:auto;right:calc(100% - var(--w) + 8px);color:#fff}
+.legend{font-size:13px;color:var(--mut);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{border-top:3px solid var(--ink);padding-top:14px}
+.card blockquote{margin:10px 0;padding:0 0 0 14px;border-left:2px solid var(--red);font-style:italic;color:var(--ink)}
+dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;margin:10px 0;font-size:15px}
+dt{color:var(--mut)}dd{margin:0}
+.nums{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin:4px 0 8px}
+.nums b{color:var(--ink);font-size:17px}
+.pattern{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.pattern div{background:var(--soft);padding:18px;border-radius:4px}
+.pattern strong{color:var(--red)}
+.idea{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
+@media(max-width:760px){.idea{grid-template-columns:minmax(0,1fr)}}
+.idea pre{white-space:pre-wrap;font:15px/1.55 Literata,Georgia,serif;margin:0;background:var(--soft);padding:14px;border-radius:4px}
+.tag{font-size:13px;color:var(--blue);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<p class="meta">Veille pubs concurrents OCCULT · rapport du 20 décembre 2026 · pubs actives en France, Belgique et Luxembourg</p>
+<h1>Les pubs qui durent vendent un rendez-vous gratuit, pas une formation</h1>
+
+<div class="lead">
+  <div>
+    <p>Sur les 13 concurrents suivis, 4 ont des pubs actives repérées. Celles qui tournent depuis des mois et touchent le plus de monde ne vendent jamais directement : elles amènent vers une masterclass ou un webinaire gratuit. Elles s'appuient toutes sur une caution « scientifique » et sur la même douleur : « vous faites tout bien, et pourtant… ».</p>
+    <h3 style="margin-top:22px">À faire cette semaine</h3>
+    <ol class="todo">
+      <li><b>Créer une masterclass gratuite</b> comme porte d'entrée vers Éveil &amp; Alchimie, plutôt que vendre les 12 semaines à froid.</li>
+      <li><b>Tester l'accroche « tout bien, et pourtant »</b>, adaptée aux phénomènes vécus (voir idée 1).</li>
+      <li><b>Occuper la preuve scientifique avec de vrais noms</b> (Emoto, Peoc'h, GCP) : Madelrieux dit « mesurable » sans rien citer.</li>
+      <li><b>Lancer le test A/B des deux stories chakras</b> (diplôme ou compréhension) avec 10 € par jour chacune pendant 7 jours.</li>
+    </ol>
+  </div>
+  <div class="fig" id="fig">
+    <h3>Les pubs qui tournent le plus longtemps</h3>
+    <p class="meta" style="font-size:13px">Jours de diffusion. Une pub qui tourne longtemps est presque toujours rentable. La portée dans l'UE est indiquée à côté.</p>
+    <div id="bars"></div>
+    <p class="legend"><span style="color:var(--red)">■</span> mène vers un rendez-vous gratuit &nbsp; <span style="color:var(--blue)">■</span> vend une formation directement</p>
+  </div>
+</div>
+
+<h2>Quatre mécaniques qui reviennent</h2>
+<div class="pattern">
+  <div><h3>Le gratuit d'abord</h3><p><strong>Mindvalley</strong> fait tourner la même masterclass gratuite depuis 587 jours (475 000 personnes touchées dans l'UE). <strong>Luc Bodin</strong> invite à un webinaire « ce soir à 20h45 ». La vente se fait ensuite, par email ou en direct.</p></div>
+  <div><h3>« Tout bien, et pourtant »</h3><p>Luc Bodin : « Vous faites tout bien. Vous dormez. Vous mangez sainement… Et pourtant, quelque chose ne tourne pas rond. » Mindvalley : « Doing everything right, and life still feels heavy. » Même douleur, en français et en anglais.</p></div>
+  <div><h3>La science comme caution</h3><p>Madelrieux : le magnétisme est « mesurable, explicable ». Alma Oasis : les phytoncides augmentent « de 50 % » l'activité immunitaire. Mindvalley met en avant Jeffrey Allen, « ingénieur pendant 15 ans ». <strong>C'est le terrain d'OCCULT, et il est en train d'être pris.</strong></p></div>
+  <div><h3>Le diplôme bradé</h3><p>Alma Oasis fait tourner 100 pubs : « Certified by next week », 73 € au lieu de 290 €, 83 % de réduction. Beaucoup de pubs, chacune touche peu de monde : c'est un modèle de volume, à l'opposé d'OCCULT.</p></div>
+</div>
+
+<h2>Les pubs à étudier, une par une</h2>
+<div class="grid" id="cards"></div>
+
+<h2>5 idées de pubs pour OCCULT</h2>
+<div id="ideas"></div>
+<p class="meta">Textes à valider. Ils ne contiennent volontairement aucune promesse de guérison ni de résultat de santé : Meta refuse ces pubs et la loi les encadre.</p>
+
+<h2>Toutes les marques suivies</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Marque</th><th>Pubs actives</th><th>Commentaire</th></tr></thead><tbody id="brands"></tbody></table></div>
+
+<h2>Méthode et limites</h2>
+<p>Les pubs viennent de l'API officielle de la Bibliothèque publicitaire de Meta, pour les pays de l'UE (France, Belgique, Luxembourg). Meta ne publie ni les ventes ni le budget : la durée de diffusion, le nombre de variantes et la portée servent d'indices. Une pub coupée vite a sans doute échoué, une pub qui dure rapporte.</p>
+<p>Les concurrents sont cherchés par leur nom dans le texte des pubs, puis filtrés sur le nom de la page qui diffuse. Une marque à « 0 » peut donc avoir des pubs qui ne citent pas son nom. Prochaine étape : passer aux identifiants exacts de leurs pages Facebook. Le Canada, la Suisse et le Royaume-Uni ne sont pas couverts par l'API.</p>
+<p class="meta">Rapport mis à jour chaque semaine et à la demande.</p>
+</main>
+
+<script>
+{
+const AD = id => `https://www.facebook.com/ads/library/?id=${id}`;
+const fmt = n => n.toLocaleString('fr-FR');
+
+const bars = [
+  {n:"Mindvalley", s:"Masterclass « Bend your reality »", j:587, r:475066, free:1},
+  {n:"Mindvalley", s:"Masterclass « Decide once »", j:215, r:60634, free:1},
+  {n:"Alma Oasis", s:"Relance sylvothérapie, 7 variantes", j:123, r:8170, free:0},
+  {n:"Madelrieux", s:"Publireportage magnétisme, 8 variantes", j:117, r:1072798, free:1},
+  {n:"Luc Bodin", s:"Webinaire mains, 8 variantes", j:48, r:153049, free:1},
+  {n:"Mindvalley", s:"Masterclass énergie, J. Allen", j:46, r:31536, free:1},
+  {n:"Alma Oasis", s:"Story géobiologie (vue par vous)", j:11, r:38496, free:0},
+];
+const max = Math.max(...bars.map(b => b.j));
+document.getElementById('bars').innerHTML = bars.map(b => {
+  const w = (b.j / max * 100).toFixed(1) + '%';
+  const wide = b.j / max > .6;
+  return `<div class="bar"><div><b>${b.n}</b><small>${b.s}</small></div>
+  <div class="track" style="--w:${w}"><div class="fill ${b.free ? 'hot' : ''}" style="width:${w}"></div>
+  <span class="${wide ? 'in' : ''}">${b.j} j · ${fmt(b.r)} pers.</span></div></div>`;
+}).join('');
+
+const cards = [
+  {m:"Mindvalley", id:"585386764030566", j:587, v:1, r:475066, t:"[FREE Masterclass] Bend Your Reality to Achieve Your Goals",
+   q:"What if I told you that the secret to living your dream life is hiding in plain sight, just beyond your current perspective?",
+   a:"Curiosité et secret caché", p:"Atteindre ses objectifs grâce aux états de conscience élevés", o:"Masterclass gratuite avec le fondateur", c:"Inscription à la masterclass",
+   w:"Une seule pub, inchangée depuis 19 mois : c'est leur machine principale. Promesse énorme, mais l'engagement demandé est minuscule (gratuit)."},
+  {m:"Académie Madelrieux (page PureSanté)", id:"1407663611315285", j:117, v:8, r:1072798, t:"Tout le monde a des dons de magnétisme",
+   q:"Depuis les révélations du Dr Madelrieux, c'est une avalanche de réactions. Des gens troublés. Secoués. Personne ne s'attendait à ça.",
+   a:"Révélation, vérité cachée, ennemi commun (« 60 ans de désinformation »)", p:"Le magnétisme est naturel, mesurable et à la portée de tous", o:"Démonstration ou vidéo, puis protocoles payants", c:"Voir la démonstration",
+   w:"La plus grosse portée du marché francophone : plus d'un million de personnes. Ton de publireportage, écrit par un tiers (« Moi-même, je ne sais plus quoi penser »). Le complotisme est efficace, mais contraire à l'image d'OCCULT."},
+  {m:"Luc Bodin (page Mental Waves)", id:"1668334664767976", j:48, v:8, r:153049, t:"Voulez vous apprendre à guérir avec les mains ?",
+   q:"Vous faites tout bien. Vous dormez. Vous mangez sainement. Vous essayez de ne pas stresser. Et pourtant, quelque chose ne tourne pas rond.",
+   a:"Douleur validée, puis nom donné au problème (« déséquilibre énergétique »)", p:"Y remédier vous-même", o:"Webinaire gratuit le soir même", c:"S'inscrire",
+   w:"Texte court, rythme parfait, urgence naturelle (« ce soir »). 8 variantes : ils la déclinent parce qu'elle convertit. Le meilleur modèle à adapter pour OCCULT."},
+  {m:"Mindvalley", id:"1576252691193223", j:36, v:1, r:21324, t:"Stop Asking Why. Ask Where.",
+   q:"You don't need to understand what's holding you back. You need to find it.",
+   a:"Contre-pied (« arrêtez de chercher pourquoi »)", p:"Trouver le blocage dans le corps et le libérer en 7 minutes", o:"Intro gratuite au travail énergétique", c:"Regarder gratuitement",
+   w:"L'exact opposé d'OCCULT, qui dit que comprendre est la clé. C'est un bon angle de contre-positionnement : « Ils disent : ne cherche pas à comprendre. Nous, si. »"},
+  {m:"Alma Oasis", id:"1276526221146594", j:123, v:3, r:1807, t:"Become a Certified Sylvotherapy Practitioner",
+   q:"As Crazy As It Sounds… You Could Be a Certified Forest Therapy Practitioner by Next Week!",
+   a:"Diplôme rapide, chiffres scientifiques", p:"Devenir praticien certifié en une semaine", o:"10 modules, 40 heures de formation continue, prix barré", c:"Accès immédiat",
+   w:"Les pubs d'Alma tournent longtemps mais touchent peu de monde : ce sont surtout des relances de visiteurs du site. Ce qu'il faut retenir : le diplôme se vend vite, et la science sert à le rendre crédible."},
+  {m:"Alma Oasis FR", id:"", j:11, v:1, r:38496, t:"Story Certification en géobiologie",
+   q:"Réseaux telluriques, eau souterraine, matériaux, ondes électromagnétiques, mémoire des lieux…",
+   a:"Rendre l'invisible concret avec un schéma", p:"Apprendre à « lire » un lieu", o:"8 modules PDF et audio, accès à vie, logos IPHM et CMA", c:"Voir l'offre",
+   w:"Récente (11 jours) mais déjà 38 000 personnes touchées en France : elle est en test et part bien. Nous en avons tiré le format de nos stories chakras."},
+];
+document.getElementById('cards').innerHTML = cards.map(c => `<article class="card">
+  <h3>${c.m}</h3>
+  <div class="nums"><span><b>${c.j}</b> jours</span><span><b>${c.v}</b> variante${c.v > 1 ? 's' : ''}</span><span><b>${fmt(c.r)}</b> pers. UE</span></div>
+  <p class="meta">${c.t}</p>
+  <blockquote>${c.q}</blockquote>
+  <dl><dt>Angle</dt><dd>${c.a}</dd><dt>Promesse</dt><dd>${c.p}</dd><dt>Offre</dt><dd>${c.o}</dd><dt>Appel à l'action</dt><dd>${c.c}</dd></dl>
+  <p>${c.w}</p>
+  ${c.id ? `<a href="${AD(c.id)}">Voir la pub dans la Bibliothèque Meta</a>` : ''}
+</article>`).join('');
+
+const ideas = [
+  {t:"Tu n'es pas fou", g:"Adaptée de Luc Bodin · vers la masterclass gratuite",
+   x:`Tu n'es pas fou.\nTu sens des choses avant qu'elles arrivent. Tu entres dans une pièce et tu sais. Tes mains chauffent sans raison.\nLes médecins disent que tout va bien. Ton entourage dit que tu te fais des idées.\nEt pourtant, ça continue.\n\nCe que tu vis a un nom, une explication, et des chercheurs qui l'ont mesuré.\nMasterclass gratuite avec Vincent, jeudi à 20h30.\n👉 Réserve ta place`},
+  {t:"Les vrais noms", g:"Contre Madelrieux · preuve scientifique",
+   x:`« C'est scientifiquement prouvé. »\nTout le monde le dit. Personne ne cite rien.\n\nNous, si :\n· Masaru Emoto et la mémoire de l'eau\n· René Peoc'h et les poussins qui attirent un robot\n· Le Global Consciousness Project de Princeton\n\nOCCULT, l'école qui t'explique ce que tu ressens, sources à l'appui.`},
+  {t:"Comprendre, pas certifier", g:"Contre Alma Oasis et SpiriVie",
+   x:`Certifié en une semaine.\n73 € au lieu de 290 €.\nUn PDF, un QCM, un diplôme.\n\nEt toujours aucune idée de ce que tu ressens vraiment.\n\nÉveil & Alchimie : 12 semaines, 5 personnes maximum, et un vrai formateur qui t'accompagne.`},
+  {t:"Ne cherche pas à comprendre ?", g:"Contre Mindvalley",
+   x:`« Ne cherche pas à comprendre pourquoi. Trouve juste où ça bloque. »\nC'est ce qu'on t'apprend partout.\n\nOn pense l'inverse.\nTant que tu ne comprends pas ce qui se passe en toi, tu dépends de la prochaine technique.\n\nOCCULT t'apprend le pourquoi.`},
+  {t:"Les stories chakras (déjà prêtes)", g:"Test A/B, format repris d'Alma Oasis",
+   x:`Story A : « Certification en ÉNERGÉTIQUE », pour l'acheteur de diplôme.\nStory B : « Ce que vous ressentez A UN NOM », pour l'avatar OCCULT.\n\nMême budget, même audience, 7 jours. Celle qui a le coût par clic le plus bas dit ce que votre audience veut acheter.`},
+];
+document.getElementById('ideas').innerHTML = ideas.map((i, k) => `<div class="idea">
+  <div><span class="tag">Idée ${k + 1}</span><h3>${i.t}</h3><p class="meta">${i.g}</p></div>
+  <pre>${i.x}</pre></div>`).join('');
+
+const brands = [
+  ["Alma Oasis", 100, "Très actif. Diplômes à prix cassés, relances des visiteurs, tests en français (géobiologie, sylvothérapie)."],
+  ["Mindvalley", 27, "Machine à masterclasses gratuites. Jeffrey Allen pousse fort l'angle énergie."],
+  ["Académie Madelrieux", 17, "Publireportages via la page PureSanté et masterclass gratuite d'hypnose."],
+  ["Luc Bodin", 8, "Webinaire gratuit via la page Mental Waves."],
+  ["Typhanie Courtois", 0, "Aucune pub repérée."],
+  ["SpiriVie", 0, "Aucune pub repérée sous ce nom."],
+  ["IFPIA", 0, ""],["Pierre Beyer", 0, ""],["Centre Horakty", 0, ""],["Christina Sergi", 0, "Québec, hors du périmètre de l'API."],
+  ["Academy of Energy Healing", 0, ""],["Siddhi Yoga", 0, ""],["Transformation Academy", 0, ""],
+];
+document.getElementById('brands').innerHTML = brands.map(b => `<tr><td>${b[0]}</td><td class="n">${b[1]}</td><td>${b[2]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

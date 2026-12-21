@@ -106,6 +106,7 @@ def classer(pubs):
             "nb_variantes": len(variantes),
             "portee_ue": portee,
             "page": ref.get("page_name"),
+            "page_id": ref.get("page_id"),
             "texte": (ref.get("ad_creative_bodies") or [""])[0],
             "titre": (ref.get("ad_creative_link_titles") or [""])[0],
             "description": (ref.get("ad_creative_link_descriptions") or [""])[0],
@@ -131,6 +132,9 @@ def main():
     sortie = {"date": date.today().isoformat(), "pays": pays, "concurrents": []}
     for c in concurrents:
         pubs = collecter(c, pays, args.max)
+        filtre = [f.lower() for f in c.get("filtre_pages", [])]
+        if filtre:
+            pubs = [p for p in pubs if any(f in (p.get("page_name") or "").lower() for f in filtre)]
         top = classer(pubs)[: args.top]
         print(f"{c['nom']} : {len(pubs)} pubs actives, {len(top)} retenues")
         sortie["concurrents"].append({"nom": c["nom"], "total_actives": len(pubs), "top": top})
