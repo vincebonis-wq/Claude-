@@ -55,8 +55,9 @@ def collecter(concurrent, pays, max_pubs):
         "fields": FIELDS,
         "limit": 100,
     }
-    if concurrent.get("page_id"):
-        params["search_page_ids"] = json.dumps([str(concurrent["page_id"])])
+    ids = concurrent.get("page_ids") or ([concurrent["page_id"]] if concurrent.get("page_id") else [])
+    if ids:
+        params["search_page_ids"] = json.dumps([str(i) for i in ids][:10])
     elif concurrent.get("recherche"):
         params["search_terms"] = concurrent["recherche"]
     else:

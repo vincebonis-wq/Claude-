@@ -1,90 +1,119 @@
 {
-  "_aide": "Source : Notion « Analyse Concurrentielle (Mai 2026) » + « Veille Concurrentielle ». 'recherche' = mots-clés cherchés dans le texte des pubs. Remplacer par 'page_id' (identifiant de la page Facebook) dès qu'il est connu : plus précis. 'filtre_pages' = ne garder que les pubs dont le nom de page contient un de ces mots (évite le bruit de la recherche par mots-clés).",
+  "_aide": "page_ids = identifiants des pages Facebook (via pub-concurrents/decouverte.py). Christina Sergi, Academy of Energy Healing, Siddhi Yoga et Transformation Academy retirés : aucune pub dans l'UE. IFFEN (climatisation), Anna Velazia (bijoux) et Therapy Succes (agence marketing) écartés le 22/12 : hors sujet.",
   "concurrents": [
     {
+      "nom": "Alexandre Nadeau",
+      "page_ids": [
+        "295716890504346"
+      ],
+      "source": "Ajouté le 22/12"
+    },
+    {
       "nom": "Typhanie Courtois — École d'Énergétique Avancée",
-      "recherche": "Typhanie Courtois",
-      "filtre_pages": [
-        "Typhanie"
-      ]
+      "page_ids": [
+        "438516906010324"
+      ],
+      "source": "Notion"
     },
     {
-      "nom": "Luc Bodin",
-      "recherche": "Luc Bodin"
+      "nom": "Luc Bodin (page Mental Waves)",
+      "page_ids": [
+        "214236555266155"
+      ],
+      "source": "Notion"
     },
     {
-      "nom": "Académie Madelrieux",
-      "recherche": "Madelrieux"
+      "nom": "Académie Madelrieux (+ publireportages PureSanté)",
+      "page_ids": [
+        "1725193854380726",
+        "106144785199190"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "SpiriVie Formations",
-      "recherche": "SpiriVie",
-      "filtre_pages": [
-        "SpiriVie"
-      ]
+      "page_ids": [
+        "1556265064672460"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "IFPIA",
-      "recherche": "IFPIA",
-      "filtre_pages": [
-        "IFPIA"
-      ]
+      "page_ids": [
+        "1623975157814940"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "Pierre Beyer",
-      "recherche": "Pierre Beyer",
-      "filtre_pages": [
-        "Beyer"
-      ]
+      "page_ids": [
+        "294257537261085"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "Centre Ésotérique Horakty",
-      "recherche": "Horakty",
-      "filtre_pages": [
-        "Horakty"
-      ]
-    },
-    {
-      "nom": "Christina Sergi",
-      "recherche": "Christina Sergi",
-      "filtre_pages": [
-        "Sergi"
-      ]
-    },
-    {
-      "nom": "Academy of Energy Healing",
-      "recherche": "Academy of Energy Healing",
-      "filtre_pages": [
-        "Energy Healing"
-      ]
-    },
-    {
-      "nom": "Siddhi Yoga",
-      "recherche": "Siddhi Yoga",
-      "filtre_pages": [
-        "Siddhi"
-      ]
-    },
-    {
-      "nom": "Transformation Academy",
-      "recherche": "Transformation Academy",
-      "filtre_pages": [
-        "Transformation Academy"
-      ]
+      "page_ids": [
+        "658337994018632"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "Mindvalley",
-      "recherche": "Mindvalley",
-      "filtre_pages": [
-        "Mindvalley"
-      ]
+      "page_ids": [
+        "719853864726295"
+      ],
+      "source": "Notion"
     },
     {
       "nom": "Alma Oasis",
-      "recherche": "Alma Oasis",
-      "filtre_pages": [
-        "Alma Oasis"
-      ]
+      "page_ids": [
+        "463365560188685",
+        "226629187190762"
+      ],
+      "source": "Ajouté le 19/12"
+    },
+    {
+      "nom": "L'Onde Cristalline — magnétisme et chamanisme",
+      "page_ids": [
+        "1741653379432628"
+      ],
+      "source": "Découvert le 22/12"
+    },
+    {
+      "nom": "Institut Padma",
+      "page_ids": [
+        "1624179031185777"
+      ],
+      "source": "Découvert le 22/12"
+    },
+    {
+      "nom": "NIJI — École des Praticiens en Santé Naturelle",
+      "page_ids": [
+        "280382048650636"
+      ],
+      "source": "Découvert le 22/12"
+    },
+    {
+      "nom": "École Lumina Vitae",
+      "page_ids": [
+        "543124805550870"
+      ],
+      "source": "Découvert le 22/12"
+    },
+    {
+      "nom": "Rayton Guillaume — formateur magnétisme",
+      "page_ids": [
+        "1607546052684517"
+      ],
+      "source": "Découvert le 22/12"
+    },
+    {
+      "nom": "La Télé du Développement Personnel",
+      "page_ids": [
+        "1550615405233793"
+      ],
+      "source": "Découvert le 22/12"
     }
   ]
 }

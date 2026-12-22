@@ -59,15 +59,16 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 </head>
 <body>
 <main>
-<p class="meta">Veille pubs concurrents OCCULT · rapport du 20 décembre 2026 · pubs actives en France, Belgique et Luxembourg</p>
-<h1>Les pubs qui durent vendent un rendez-vous gratuit, pas une formation</h1>
+<p class="meta">Veille pubs concurrents OCCULT · rapport du 22 décembre 2026 · pubs actives en France, Belgique et Luxembourg</p>
+<h1>Les pubs qui durent offrent d'abord quelque chose de gratuit</h1>
 
 <div class="lead">
   <div>
-    <p>Sur les 13 concurrents suivis, 4 ont des pubs actives repérées. Celles qui tournent depuis des mois et touchent le plus de monde ne vendent jamais directement : elles amènent vers une masterclass ou un webinaire gratuit. Elles s'appuient toutes sur une caution « scientifique » et sur la même douleur : « vous faites tout bien, et pourtant… ».</p>
+    <p>16 concurrents suivis, dont 12 avec des pubs actives, soit plus de 700 pubs analysées. Celles qui tournent depuis des mois et touchent le plus de monde ne vendent jamais la formation directement. Elles offrent d'abord un défi de 7 jours, une conférence, un quiz ou un livre à 7 $. Elles s'appuient sur une caution « scientifique » ou médicale et sur la même douleur : « vous faites tout bien, et pourtant… ».</p>
+    <p><strong style="color:var(--red)">Attention :</strong> l'École Lumina Vitae diffuse déjà « Et si ce que tu ressens depuis toujours avait un sens ? », très proche de notre story B. Il faut nous en démarquer avec la preuve scientifique et le groupe de 5.</p>
     <h3 style="margin-top:22px">À faire cette semaine</h3>
     <ol class="todo">
-      <li><b>Créer une masterclass gratuite</b> comme porte d'entrée vers Éveil &amp; Alchimie, plutôt que vendre les 12 semaines à froid.</li>
+      <li><b>Créer une porte d'entrée gratuite</b> vers Éveil &amp; Alchimie, plutôt que vendre les 12 semaines à froid : une masterclass, ou un défi de 7 jours comme L'Onde Cristalline (en ligne depuis 391 jours).</li>
       <li><b>Tester l'accroche « tout bien, et pourtant »</b>, adaptée aux phénomènes vécus (voir idée 1).</li>
       <li><b>Occuper la preuve scientifique avec de vrais noms</b> (Emoto, Peoc'h, GCP) : Madelrieux dit « mesurable » sans rien citer.</li>
       <li><b>Lancer le test A/B des deux stories chakras</b> (diplôme ou compréhension) avec 10 € par jour chacune pendant 7 jours.</li>
@@ -77,7 +78,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
     <h3>Les pubs qui tournent le plus longtemps</h3>
     <p class="meta" style="font-size:13px">Jours de diffusion. Une pub qui tourne longtemps est presque toujours rentable. La portée dans l'UE est indiquée à côté.</p>
     <div id="bars"></div>
-    <p class="legend"><span style="color:var(--red)">■</span> mène vers un rendez-vous gratuit &nbsp; <span style="color:var(--blue)">■</span> vend une formation directement</p>
+    <p class="legend"><span style="color:var(--red)">■</span> mène vers un rendez-vous gratuit &nbsp; <span style="color:var(--blue)">■</span> vend directement (formation ou livre)</p>
   </div>
 </div>
 
@@ -101,7 +102,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 
 <h2>Méthode et limites</h2>
 <p>Les pubs viennent de l'API officielle de la Bibliothèque publicitaire de Meta, pour les pays de l'UE (France, Belgique, Luxembourg). Meta ne publie ni les ventes ni le budget : la durée de diffusion, le nombre de variantes et la portée servent d'indices. Une pub coupée vite a sans doute échoué, une pub qui dure rapporte.</p>
-<p>Les concurrents sont cherchés par leur nom dans le texte des pubs, puis filtrés sur le nom de la page qui diffuse. Une marque à « 0 » peut donc avoir des pubs qui ne citent pas son nom. Prochaine étape : passer aux identifiants exacts de leurs pages Facebook. Le Canada, la Suisse et le Royaume-Uni ne sont pas couverts par l'API.</p>
+<p>Depuis le 22 décembre, chaque concurrent est suivi par l'identifiant exact de sa page Facebook : plus aucune pub n'est ratée. Les nouveaux concurrents ont été trouvés en cherchant dans les pubs actives les mots clés du secteur (médiumnité, magnétiseur, soins énergétiques, chakras, éveil spirituel…). Le Canada, la Suisse et le Royaume-Uni ne sont pas couverts par l'API.</p>
 <p class="meta">Rapport mis à jour chaque semaine et à la demande.</p>
 </main>
 
@@ -111,13 +112,15 @@ const AD = id => `https://www.facebook.com/ads/library/?id=${id}`;
 const fmt = n => n.toLocaleString('fr-FR');
 
 const bars = [
+  {n:"La Télé du Dév. Perso", s:"Visioconférence gratuite médium", j:873, r:111164, free:1},
   {n:"Mindvalley", s:"Masterclass « Bend your reality »", j:587, r:475066, free:1},
-  {n:"Mindvalley", s:"Masterclass « Decide once »", j:215, r:60634, free:1},
-  {n:"Alma Oasis", s:"Relance sylvothérapie, 7 variantes", j:123, r:8170, free:0},
-  {n:"Madelrieux", s:"Publireportage magnétisme, 8 variantes", j:117, r:1072798, free:1},
-  {n:"Luc Bodin", s:"Webinaire mains, 8 variantes", j:48, r:153049, free:1},
-  {n:"Mindvalley", s:"Masterclass énergie, J. Allen", j:46, r:31536, free:1},
-  {n:"Alma Oasis", s:"Story géobiologie (vue par vous)", j:11, r:38496, free:0},
+  {n:"L'Onde Cristalline", s:"Défi médium 7 jours offert", j:391, r:308112, free:1},
+  {n:"Alexandre Nadeau", s:"Livre à 7 $, 6 variantes", j:386, r:106908, free:0},
+  {n:"L'Onde Cristalline", s:"Formation offerte de 2h30", j:297, r:455876, free:1},
+  {n:"PureSanté", s:"Conférence, 16 variantes", j:273, r:3755123, free:1},
+  {n:"Institut Padma", s:"Conférence gratuite, 10 variantes", j:207, r:164151, free:1},
+  {n:"Alma Oasis", s:"Relance sylvothérapie", j:123, r:8170, free:0},
+  {n:"Rayton Guillaume", s:"Magnétiseur certifié, 8 variantes", j:30, r:63325, free:0},
 ];
 const max = Math.max(...bars.map(b => b.j));
 document.getElementById('bars').innerHTML = bars.map(b => {
@@ -129,6 +132,26 @@ document.getElementById('bars').innerHTML = bars.map(b => {
 }).join('');
 
 const cards = [
+  {m:"L'Onde Cristalline (magnétisme et chamanisme)", id:"936726438928710", j:297, v:3, r:455876, t:"Découvrez le don de Médium Formation Offerte",
+   q:"Comment développer ses dons spirituels ? Je vous offre une formation de 2h30 pour savoir comment développer ses dons de médium !",
+   a:"Dons à éveiller, progression en 4 étapes", p:"Développer intuition, médiumnité et clairvoyance", o:"Formation vidéo gratuite de 2h30, plus un défi de 7 jours et un quiz « test médiumnité »", c:"Accès offert",
+   w:"Le concurrent le plus proche du sujet d'OCCULT. Trois portes d'entrée gratuites qui tournent depuis 9 à 13 mois, chacune vue par plus de 300 000 personnes. Le quiz « Testez vos dons » est un format à copier."},
+  {m:"PureSanté (Madelrieux, Charbonier, Pr Humbert)", id:"1512767194241603", j:273, v:16, r:3755123, t:"La conférence qui fait parler dans toute la francophonie",
+   q:"Mon père avait une expression pour ça. « On passe notre vie à courir. Sans jamais savoir ce qu'on fuit. »",
+   a:"Histoire personnelle, puis tension du quotidien, puis un médecin comme caution", p:"Sortir de l'état de tension permanent", o:"Conférence d'un médecin, places limitées", c:"Réserver sa place",
+   w:"La plus grosse machine du marché francophone : 3,75 millions de personnes touchées, 16 variantes, 9 mois. Ce média fait la promotion de plusieurs « docteurs ». Leur force : le titre de médecin. Celle d'OCCULT : des études citées, à la place d'un titre."},
+  {m:"École Lumina Vitae", id:"1470653331833721", j:15, v:1, r:52679, t:"Stage Médiumnité",
+   q:"Et si ce que tu ressens depuis toujours avait un sens ? Tu as parfois des intuitions qui se révèlent justes ? Tu ressens les émotions ou les énergies des autres sans savoir pourquoi ?",
+   a:"Exactement l'avatar OCCULT : « je vis des choses sans les comprendre »", p:"Donner un sens à ses ressentis", o:"Stage médiumnité en présentiel ou en visio", c:"En savoir plus",
+   w:"Récente mais 52 000 personnes en 15 jours. C'est presque mot pour mot l'angle de notre story B. Pour s'en démarquer : les preuves (Emoto, Peoc'h, GCP), le groupe de 5, et le ton sans bullshit."},
+  {m:"Alexandre Nadeau", id:"1329564391964007", j:386, v:6, r:106908, t:"Comment vivre des changements durables 7 $",
+   q:"Il est temps que ça change ! C'est ce que je me suis dit quand j'étais à mon plus bas…",
+   a:"Récit d'échec personnel (« j'ai continué à souffrir pendant 8 ans »)", p:"Des changements réels et durables", o:"Livre à 7 $, « 200 000 $ et 25 ans de recherche distillés »", c:"Acheter le livre",
+   w:"Un petit produit d'appel payant plutôt que du gratuit : 110 pubs actives, dont certaines depuis plus d'un an. Il filtre les curieux et finance la publicité. Une piste pour OCCULT : un guide à 7 € « Les 7 phénomènes que la science n'explique pas »."},
+  {m:"Rayton Guillaume (formateur magnétisme)", id:"1172371435383253", j:30, v:8, r:63325, t:"Devenez magnétiseur et énergéticien certifié",
+   q:"Devenir magnétiseur ne repose pas sur un « don ». C'est une compétence qui s'apprend, se développe et se structure.",
+   a:"Démystifier le don, rendre le sujet accessible", p:"Transformer sa sensibilité en métier", o:"Formation certifiante", c:"Devenir magnétiseur",
+   w:"Même discours que Madelrieux (« pas un don, une propriété naturelle »). L'angle « tout le monde peut » se répand. OCCULT peut prendre le contre-pied : « Tu n'as pas besoin d'apprendre à ressentir. Tu ressens déjà. »"},
   {m:"Mindvalley", id:"585386764030566", j:587, v:1, r:475066, t:"[FREE Masterclass] Bend Your Reality to Achieve Your Goals",
    q:"What if I told you that the secret to living your dream life is hiding in plain sight, just beyond your current perspective?",
    a:"Curiosité et secret caché", p:"Atteindre ses objectifs grâce aux états de conscience élevés", o:"Masterclass gratuite avec le fondateur", c:"Inscription à la masterclass",
@@ -181,14 +204,22 @@ document.getElementById('ideas').innerHTML = ideas.map((i, k) => `<div class="id
   <pre>${i.x}</pre></div>`).join('');
 
 const brands = [
-  ["Alma Oasis", 100, "Très actif. Diplômes à prix cassés, relances des visiteurs, tests en français (géobiologie, sylvothérapie)."],
-  ["Mindvalley", 27, "Machine à masterclasses gratuites. Jeffrey Allen pousse fort l'angle énergie."],
-  ["Académie Madelrieux", 17, "Publireportages via la page PureSanté et masterclass gratuite d'hypnose."],
-  ["Luc Bodin", 8, "Webinaire gratuit via la page Mental Waves."],
-  ["Typhanie Courtois", 0, "Aucune pub repérée."],
-  ["SpiriVie", 0, "Aucune pub repérée sous ce nom."],
-  ["IFPIA", 0, ""],["Pierre Beyer", 0, ""],["Centre Horakty", 0, ""],["Christina Sergi", 0, "Québec, hors du périmètre de l'API."],
-  ["Academy of Energy Healing", 0, ""],["Siddhi Yoga", 0, ""],["Transformation Academy", 0, ""],
+  ["La Télé du Développement Personnel", 300, "Plus de 300 pubs actives. Visioconférences gratuites avec des intervenants invités, certaines en ligne depuis plus de 2 ans."],
+  ["Alexandre Nadeau", 110, "Livre à 7 $ comme produit d'appel, récit d'échec personnel."],
+  ["Madelrieux + PureSanté", 107, "Média de publireportages et de conférences de médecins : la plus grosse portée du marché."],
+  ["Alma Oasis", 89, "Diplômes à prix cassés, relances des visiteurs, tests en français."],
+  ["Mindvalley", 42, "Masterclasses gratuites, angle énergie avec Jeffrey Allen."],
+  ["Rayton Guillaume", 33, "Magnétiseur certifié, hypnose, reconversion."],
+  ["NIJI", 20, "Cursus de praticien énergéticien en présentiel (Toulouse)."],
+  ["Institut Padma", 12, "Conférence gratuite sur une méthode de magnétisme, stages de 3 jours."],
+  ["L'Onde Cristalline", 6, "Peu de pubs, mais très efficaces : défi, quiz et formation gratuite."],
+  ["Luc Bodin (Mental Waves)", 2, "Webinaires gratuits."],
+  ["École Lumina Vitae", 2, "Stage médiumnité : angle très proche d'OCCULT."],
+  ["Typhanie Courtois", 0, "Page identifiée, aucune pub active en ce moment."],
+  ["SpiriVie", 0, "Page identifiée, aucune pub active en ce moment."],
+  ["IFPIA", 0, "Page identifiée, aucune pub active en ce moment."],
+  ["Pierre Beyer", 0, "Page identifiée, aucune pub active en ce moment."],
+  ["Centre Horakty", 0, "Page identifiée, aucune pub active en ce moment."],
 ];
 document.getElementById('brands').innerHTML = brands.map(b => `<tr><td>${b[0]}</td><td class="n">${b[1]}</td><td>${b[2]}</td></tr>`).join('');
 }
